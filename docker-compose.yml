@@ -1,0 +1,10 @@
+services:
+  custom-reader:
+    build: .
+    container_name: custom-reader
+    ports:
+      - "9192:9192"
+    environment:
+      - HTTP_PROXY=${HTTP_PROXY}
+      - HTTPS_PROXY=${HTTPS_PROXY}
+    restart: unless-stopped

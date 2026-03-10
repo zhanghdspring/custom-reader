@@ -1,0 +1,17 @@
+{
+  "name": "custom-reader",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "网页正文提取服务，返回与 Jina r.jina.ai 兼容的 JSON 格式",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "jsdom": "^25.0.0",
+    "turndown": "^7.2.0",
+    "undici": "^6.0.0"
+  }
+}
